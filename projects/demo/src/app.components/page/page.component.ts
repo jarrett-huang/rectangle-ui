@@ -49,7 +49,7 @@ import { matConstruction } from "@ng-icons/material-icons/baseline";
       Copyright © {{ copyRightYear }}
       <a class="underline" target="_blank" href="https://jhuang.ca">Jarrett Huang</a>
       | MIT License |
-      <a class="underline" target="_blank" href="https://github.com/jarretthuang/rectangle-ui">
+      <a class="underline" target="_blank" href="https://github.com/jarrett-huang/rectangle-ui">
         Github
       </a>
     </div>
